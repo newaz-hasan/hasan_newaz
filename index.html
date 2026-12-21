@@ -122,34 +122,31 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
 
 <div class="stats">
 <div class="stat"><b>1 Q1</b><span>journal paper, Biomedical Signal Processing and Control (IF 5.7)</span></div>
-<div class="stat"><b>5</b><span>conference papers: 3 published, 1 presented, 1 submitted</span></div>
+<div class="stat"><b>4</b><span>conference papers: 3 published, 1 presented</span></div>
 <div class="stat"><b>3.64 / 4.00</b><span>CGPA, B.Sc. in EEE, BUET (2020–2025)</span></div>
 </div>
 </div>
 
 <section id="about" class="alt"><div class="wrap">
 <h2 style="margin-bottom:20px">About</h2>
-<div class="two" style="grid-template-columns:1.25fr 1fr">
+<div class="two" style="grid-template-columns:1.3fr 1fr">
 <div>
-<p>My undergraduate thesis at BUET, supervised by Dr. Mohammed Imamul Hassan Bhuiyan, addressed the automated detection of Cyclic Alternating Patterns (CAP) in sleep EEG, a periodic biomarker of sleep instability that is closely related to neurological and sleep disorders. Scoring CAP by hand is time consuming and subjective, so we developed Trans-RCed, a self-attention-based transformer combined with a residual convolutional encoder-decoder for single-channel EEG. It surpassed existing state-of-the-art methods under leave-one-out cross-validation on the PhysioNet CAP Sleep Database, and the work was published in Biomedical Signal Processing and Control (Q1).</p>
-<p style="margin-top:12px">The model classified well but gave limited insight into the spectral and temporal features behind its decisions, which matters when clinicians need to trust a diagnosis. That finding led to my work on explainable dual-domain brain tumor classification. It fuses spatial features from EfficientNetB0 with frequency-domain features from a 2D discrete wavelet transform, and uses Grad-CAM and LIME to show which image regions and spectral features drive each prediction. It was presented at an international conference and will be published soon.</p>
-<p style="margin-top:12px">Alongside these, I published a study on sleep disorder classification from single-channel EEG at an IEEE conference, comparing machine learning classifiers and finding the best performance with EEG from sleep stage 4 (S4). I also built FlameCure, an autonomous surveillance car that detects fire from camera images (OpenCV and machine learning) and from IR and smoke sensors, and extinguishes it without human intervention.</p>
+<p>I am a Lecturer in EEE at ADUST and a BUET graduate working on trustworthy AI for healthcare. Deep learning can pick out subtle patterns in biomedical signals and images, but the models are often hard to interpret, heavy to run, and difficult to deploy in clinics.</p>
+<p style="margin-top:12px">My thesis, supervised by Dr. Mohammed Imamul Hassan Bhuiyan, produced Trans-RCed, a transformer-based model that detects cyclic alternating patterns, a marker of sleep instability, from a single EEG channel. It was published in Biomedical Signal Processing and Control (Q1). It worked well but could not show which signal features drove its decisions, and that gap led me to explainable AI. My brain tumor classification work combines spatial and wavelet-domain features and uses Grad-CAM and LIME to show what the model looks at.</p>
 </div>
-<div>
-<h3 class="sub">Research direction</h3>
-<p>Transformer-based deep learning performs well on biomedical signals and medical images. Limited interpretability, high computing demand, latency and the difficulty of clinical deployment keep it from real-time use in critical areas like healthcare. I work on two questions under the umbrella of AI in healthcare:</p>
-<ol style="padding-left:20px;margin-top:10px">
-<li style="margin-bottom:8px">How can we investigate the latent space of state-of-the-art models to theoretically ensure interpretability and explainability?</li>
-<li>How can we design these models to be more efficient on edge devices, and reliable and safe for crucial areas like healthcare?</li>
-</ol>
-<p style="margin-top:12px">These questions are my main motivation for pursuing a Ph.D. and developing trustworthy, efficient AI methods for healthcare.</p>
+<div class="card">
+<h3 class="sub" style="margin-bottom:10px">Questions I want to answer</h3>
+<ul class="clean">
+<li style="margin-bottom:8px"><b>Interpretability.</b> How can we study the latent space of modern models to make them explainable?</li>
+<li><b>Efficiency and safety.</b> How can we make them run well on edge devices and stay reliable in healthcare?</li>
+</ul>
 </div>
 </div>
 </div></section>
 
 <section id="research"><div class="wrap">
 <h2>Research highlights</h2>
-<p class="lead">Three lines of work, each combining a deep learning model with a way to check what it has learned.</p>
+<p class="lead">Two lines of work, each combining a deep learning model with a way to check what it has learned.</p>
 <div class="cards">
 <div class="card">
 <h3>Sleep microstructure from a single EEG channel</h3>
@@ -165,12 +162,6 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
 <div class="tags"><span>MRI</span><span>Wavelets</span><span>Grad-CAM</span><span>LIME</span></div>
 <a href="papers/Newaz_XAI_Brain_Tumor_CSDE2026_first_page.pdf">Abstract and first page</a>
 </div>
-<div class="card">
-<h3>Auditable digital twins for agrivoltaics</h3>
-<p>A framework for verifying PV forecasts across models and screening crop suitability, developed with the ADUST research group and a University Research Grant.</p>
-<p class="res">Submitted to the International Conference on Electrical and Computer Engineering, 2026.</p>
-<div class="tags"><span>Digital twin</span><span>Solar PV</span><span>Verification</span></div>
-</div>
 </div>
 </div></section>
 
@@ -183,7 +174,6 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
 <li><strong>Explainable AI Based Dual-Domain Deep Network for Brain Tumor Classification</strong><br><span class="meta"><span class="pill acc">Presented</span>IEEE Asia-Pacific Conference on Computer Science and Data Engineering (CSDE), Cox’s Bazar, 2026. To appear in the proceedings.</span><a class="lnk" href="papers/Newaz_XAI_Brain_Tumor_CSDE2026_first_page.pdf">[Abstract and first page]</a></li>
 <li><strong>FlameCure: An Autonomous Indoor Fire Detection and Extinguishing Surveillance Car Using Image Processing</strong><br><span class="meta"><span class="pill pub">Published</span>ECCE, Chittagong, 2025</span><a class="lnk" href="https://ieeexplore.ieee.org/abstract/document/11013805">[Paper]</a></li>
 <li><strong>DisBot: An Automated Medicine Dispensing Robot for Efficient Delivery</strong><br><span class="meta"><span class="pill pub">Published</span>International Conference on Quantum Photonics, Artificial Intelligence, and Networking (QPAIN), Rangpur, 2025</span><a class="lnk" href="https://ieeexplore.ieee.org/document/11171744">[Paper]</a></li>
-<li><strong>An Auditable Agrivoltaic Digital-Twin Framework for Cross-Model PV Forecast Verification and Crop-Suitability Screening</strong><br><span class="meta"><span class="pill sub">Submitted</span>International Conference on Electrical and Computer Engineering, 2026</span></li>
 </ol>
 </div></section>
 
@@ -194,8 +184,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
 <h3 class="sub">Academic and research experience</h3>
 <div class="tl">
 <div class="it"><span class="when">Sep 2025 to present</span><h3>Lecturer, Dept. of EEE, ADUST</h3><p>Teaching Control System I, Signals and Systems, Radar and Satellite Communication, Robotics and Automation, Wireless and Mobile Communication, and Internet of Things. Supervising student projects.</p></div>
-<div class="it"><span class="when">Jun 2026 to Dec 2026</span><h3>Research, Innovation and Design Club (RIDC), ADUST</h3><p>Explainable AI for clinical decisions, and a digital twin for efficient solar PV.</p></div>
-<div class="it"><span class="when">May 2026 to present</span><h3>University Research Grant, ADUST</h3><p>Smart Green Energy Lab and application of digital twins in solar system efficiency control.</p></div>
+<div class="it"><span class="when">Jun 2026 to Dec 2026</span><h3>Research, Innovation and Design Club (RIDC), ADUST</h3><p>Explainable AI based deep learning framework for clinical decision, including the dual-domain brain tumor classification work.</p></div>
 <div class="it"><span class="when">Nov 2023 to Feb 2025</span><h3>Undergraduate thesis, BUET</h3><p>Deep learning and machine learning approaches for CAP detection and sleep disorder classification. Supervisor: Dr. Mohammed Imamul Hassan Bhuiyan.</p></div>
 <div class="it"><span class="when">Jun to Jul 2024</span><h3>Intern, Walton Hi-Tech Industries PLC</h3></div>
 </div>
@@ -242,6 +231,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
 <div><h3>Programming</h3><div class="tags"><span>Python</span><span>MATLAB</span><span>C / C++</span><span>Verilog</span><span>ROS</span></div></div>
 <div><h3>Machine learning</h3><div class="tags"><span>PyTorch</span><span>TensorFlow</span><span>Transformers</span><span>CNNs</span><span>RNNs</span><span>GNNs</span><span>LLMs</span></div></div>
 <div><h3>Simulation</h3><div class="tags"><span>MATLAB and Simulink</span><span>Quartus</span><span>PSpice</span><span>AutoCAD</span><span>Proteus</span><span>PSAF</span></div></div>
+<div><h3>Other software</h3><div class="tags"><span>Microsoft Office Suite</span><span>Adobe Acrobat Pro</span></div></div>
 <div><h3>Hardware</h3><div class="tags"><span>Arduino</span><span>ESP32</span><span>Analog and digital circuits</span></div></div>
 </div>
 </div></section>
